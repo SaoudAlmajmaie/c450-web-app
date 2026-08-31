@@ -2,7 +2,7 @@ export default {
   name: 'navbar-component',
   template: /* html */ `
     <nav class="navbar sticky-top bg-white border-bottom px-3">
-      <span class="navbar-brand mb-0 h1"><i class="bi bi-bootstrap-fill me-2"></i>Web App Starter</span>
+      <span class="navbar-brand mb-0 h1"><i class="bi bi-bootstrap-fill me-2"></i>Mustafa's Web App</span>
 
       <div class="ms-auto d-flex gap-2">
         <router-link class="btn btn-outline-primary btn-sm" to="/">
